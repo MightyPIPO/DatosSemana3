@@ -1,0 +1,62 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="573F423F-52EB-2FA1-3A5A-58A65E6C240E" name="Sucursal">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>013A602E-E4F0-B165-E3EA-3A1DADB13C0F</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="NumeroSuc" id="F3B7A33F-6589-D634-CFF6-4A6A6913B33C">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>E1EB4A4A-FAF3-3E10-1E78-3D136BF33DF4</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NombreSuc" id="F3C7C80D-CA38-9F4C-43A8-3E5A1B6D4247">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>D5247B31-B893-2F22-8130-E2C8A6CAE4CB</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DireccionSuc" id="C6D903D6-4E3F-6A5C-46AB-2AED377E04DA">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>2BBB316F-D4DB-22B2-0BE9-26F8BA488E75</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>40 CHAR</dataTypeSize>
+<ownDataTypeParameters>40 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F63F0DD8-F6AC-3A64-278A-452B4FB7EC74" name="Sucursal_PK">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>E17D45B2-0FC3-F13F-1185-E847B06F592C</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F3B7A33F-6589-D634-CFF6-4A6A6913B33C"/>
+<colUsage columnID="F3C7C80D-CA38-9F4C-43A8-3E5A1B6D4247"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

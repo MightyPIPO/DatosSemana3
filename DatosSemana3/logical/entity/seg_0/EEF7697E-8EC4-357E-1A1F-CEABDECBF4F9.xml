@@ -1,0 +1,95 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="EEF7697E-8EC4-357E-1A1F-CEABDECBF4F9" name="Producto">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:18:12 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="NumeroProd" id="BC340ACC-AA9C-65A9-B332-6D7565226025">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:18:30 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="DescripcionProd" id="75E5C193-3B1F-3FD1-99B2-04880408353F">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:19:16 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ValorProd" id="45D1675B-E5F0-935B-9202-DE361311FD42">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:20:05 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="MarcaProd" id="24E1081B-8851-CEE8-8F35-31ECF90C5451">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:20:36 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="StockProd" id="F7D0E46B-B291-DBAB-38F6-BDA3FF1DF369">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:21:30 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="E96571DB-EA57-82FB-4D7B-2499059922F5" name="Producto PK">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:18:45 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>BC340ACC-AA9C-65A9-B332-6D7565226025</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,83 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F476D4FD-3720-17ED-3A26-A99D57D4C5EE" name="Producto">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>EEF7697E-8EC4-357E-1A1F-CEABDECBF4F9</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="NumeroProd" id="ABA401AE-2983-D086-B559-9561B16933AD">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>BC340ACC-AA9C-65A9-B332-6D7565226025</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DescripcionProd" id="E7299D56-CCAB-FD44-8E5D-4B2D420A004F">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>75E5C193-3B1F-3FD1-99B2-04880408353F</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ValorProd" id="2EF5942C-8DF5-585D-3064-CB2F579774CD">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>45D1675B-E5F0-935B-9202-DE361311FD42</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MarcaProd" id="0DEC9304-6008-AB5E-7CAF-8A476CD9EE71">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>24E1081B-8851-CEE8-8F35-31ECF90C5451</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="StockProd" id="2DF7D6BD-08AB-F786-1F76-651FD3201677">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>F7D0E46B-B291-DBAB-38F6-BDA3FF1DF369</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F7AEC943-F4BA-480B-A0B2-E0A44E06CC2B" name="Producto_PK">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>E96571DB-EA57-82FB-4D7B-2499059922F5</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="ABA401AE-2983-D086-B559-9561B16933AD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

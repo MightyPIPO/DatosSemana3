@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="64C59C5B-239B-B593-8122-23EC2FBEC4E5" containerWithKeyObject="77B3E899-C4F7-2EA8-F22C-CB9D1F23DD01" localFKIndex="1601D4EA-9935-468F-E011-3E01B0D50858" name="Trabajador_Sucursal_FK">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>0A4A561B-D4E1-DFFD-F544-D5542ED05AEA</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<referredTableLongName>Sucursal</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>573F423F-52EB-2FA1-3A5A-58A65E6C240E</referredTableID>
+<keyObject>F63F0DD8-F6AC-3A64-278A-452B4FB7EC74</keyObject>
+<referredKeyID>F63F0DD8-F6AC-3A64-278A-452B4FB7EC74</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>NumeroSuc,NombreSuc</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

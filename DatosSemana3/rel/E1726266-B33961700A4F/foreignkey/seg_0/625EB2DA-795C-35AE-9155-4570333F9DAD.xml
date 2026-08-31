@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="625EB2DA-795C-35AE-9155-4570333F9DAD" containerWithKeyObject="77B3E899-C4F7-2EA8-F22C-CB9D1F23DD01" localFKIndex="C1EFC515-317E-2B2F-F8A5-2B460DA450E8" name="Trabajador_Cargo_FK">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>5A8B2D78-13CA-A28C-9939-19B5BCB2808F</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<referredTableLongName>Cargo</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>C1035EF2-DEB7-E627-EE7E-78839EB0B41D</referredTableID>
+<keyObject>328F9A39-D595-DAC3-9FE4-2D41D6343115</keyObject>
+<referredKeyID>328F9A39-D595-DAC3-9FE4-2D41D6343115</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CodigoCargo</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

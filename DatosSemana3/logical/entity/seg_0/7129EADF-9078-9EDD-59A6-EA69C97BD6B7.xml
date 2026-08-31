@@ -1,0 +1,205 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="7129EADF-9078-9EDD-59A6-EA69C97BD6B7" name="Practicante">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:27:32 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="RutPrac" id="EE38FB02-DB76-3E75-943D-DD2BA33458FF">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:37:29 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>9 CHAR</dataTypeSize>
+<ownDataTypeParameters>9 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NombrePrac" id="F1E27560-4A0E-1C48-2A51-E5701FA127FA">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:39:49 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>40 CHAR</dataTypeSize>
+<ownDataTypeParameters>40 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="FechaNacPrac" id="390E2A47-5B91-80F6-A46C-2EE2BE24C01A">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:40:23 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="FechaContrPrac" id="E185934F-9B7F-A567-BD3E-787131D40777">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:41:41 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NumeroContrPrac" id="B227D72A-DC47-622D-3657-CE7B0D962265">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:42:29 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>9 CHAR</dataTypeSize>
+<ownDataTypeParameters>9 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="SucursalPrac" id="20429BD3-9B5A-92ED-6E84-C88585723952">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:43:51 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>40 CHAR</dataTypeSize>
+<ownDataTypeParameters>40 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="CompensacionPrac" id="B27146FD-9AF3-6E84-4C1B-09A315E7CC7E">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:44:17 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="DireccionPrac" id="2D81A870-13B6-F105-C500-D00CDFC76D66">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:45:10 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>40 CHAR</dataTypeSize>
+<ownDataTypeParameters>40 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="CargoPrac" id="C5435686-8BF2-0D84-8BE5-16E287826AC9">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:46:39 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="GeneroPrac" id="DD3DA2D7-2A37-A7AB-E7A5-A4906EFBF03B">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:47:25 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>5 CHAR</dataTypeSize>
+<ownDataTypeParameters>5 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NumeroSuc" id="E75CB3B1-8C91-EDEC-8D44-1B484DB70111">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:56:30 UTC</createdTime>
+<generatorID>F60E0FC6-9D29-9611-9CFC-18D71A2B1AEF</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<referedAttribute>E1EB4A4A-FAF3-3E10-1E78-3D136BF33DF4</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NombreSuc" id="82A1B41F-8ACD-DFF0-5A27-A2F9C6E4196F">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:56:30 UTC</createdTime>
+<generatorID>F60E0FC6-9D29-9611-9CFC-18D71A2B1AEF</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<referedAttribute>D5247B31-B893-2F22-8130-E2C8A6CAE4CB</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="CodigoCargo" id="22EA8217-63F4-48AE-C73E-8FB4833C0A67">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:00:44 UTC</createdTime>
+<generatorID>85854916-C204-1D44-326E-74483A417C22</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<referedAttribute>CA7D3925-71B2-5657-E6DC-FE5237E0BCBD</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="29329731-D259-C2BF-A277-5AE2A34727A3" name="Cliente PK">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:39:02 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>EE38FB02-DB76-3E75-943D-DD2BA33458FF</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,122 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B84C4E91-05CF-B723-2E35-F1F14447E13E" name="Cliente">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>FA34F40C-50D3-E91B-70B8-B20DFF08C8AE</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="NumeroCompra" id="178419F7-82F3-BDCA-5A33-AA61674736F5">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>8DBF89C2-E5D7-E4C1-770E-3510E17CB8C7</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PuntosCliente" id="C6B82C31-FD0A-74E0-C86F-74565BB5E6BC">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>05ACE4CB-FBD1-F5B9-9D81-8870D23E3F41</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="VIP" id="97FC1179-3DE2-9222-457B-DAFB56E23B0C">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>B3F484CB-86D5-96A6-00AA-FAD67B96733F</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT033</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Boleta_NumeroBoleta" id="74449920-EB52-9E93-153E-A3E2C948FD31">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>7963C553-0563-B555-8687-752772D86414</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F2BE041F-E7E4-AFCA-68D1-E041E863E0DC" referredColumn="2E6B8E90-D853-6E51-FC60-4360DFD4FBF0"/>
+</associations>
+</Column>
+<Column name="Trabajador_RutTrb" id="0959AB66-2C75-7079-9AAF-4FFEA9DA2EE8">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>2CC213A3-B08D-718C-22BC-AA5041503159</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>9 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9D450F4A-5AC1-8C0A-9E01-C2F427DF9DB1" referredColumn="9C7589F0-0747-36D9-DCD9-F2D6D318C1C8"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C3317651-96D2-C8A8-BD63-ADA2D8CF7BA7" name="Cliente_PK">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>8BB3E04F-F1FF-BE14-9768-9CAFFB2AB148</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="178419F7-82F3-BDCA-5A33-AA61674736F5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B9BFF315-840E-21AD-7516-2CA6BDAEC278" name="Cliente__IDX">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>CF625EA2-A5B3-80C5-310E-9E063FD50208</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="74449920-EB52-9E93-153E-A3E2C948FD31"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DEDF6D9A-6D1D-3D97-6957-A6556BA62DCD" name="Cliente_Boleta_FK">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>CF625EA2-A5B3-80C5-310E-9E063FD50208</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="74449920-EB52-9E93-153E-A3E2C948FD31"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="CD3C1FF4-C21F-1259-2177-EE243248B0EB" name="Cliente_Trabajador_FK">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>39322B80-D1BE-6477-7626-88205E211B67</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0959AB66-2C75-7079-9AAF-4FFEA9DA2EE8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

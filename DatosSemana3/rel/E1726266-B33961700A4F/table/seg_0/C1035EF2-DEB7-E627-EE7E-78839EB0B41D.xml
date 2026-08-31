@@ -1,0 +1,49 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C1035EF2-DEB7-E627-EE7E-78839EB0B41D" name="Cargo">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>880484F9-23CC-D2D1-BE21-7F7E7356C291</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CodigoCargo" id="FA0DA21E-D0D2-35C8-EE63-AE35272D4F9A">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>CA7D3925-71B2-5657-E6DC-FE5237E0BCBD</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DescripcionCargo" id="8EA671FC-30A6-F6D6-B27E-E75A8FA2CAD7">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>52C27F40-5D25-0D5E-5523-78897BB49134</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="328F9A39-D595-DAC3-9FE4-2D41D6343115" name="Cargo_PK">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>BE4B06FC-4D59-49AF-B942-7E4AA7D7D21E</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FA0DA21E-D0D2-35C8-EE63-AE35272D4F9A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

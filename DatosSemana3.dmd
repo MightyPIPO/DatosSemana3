@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="DatosSemana3" id="AA21F2F1-0A4B-D9D3-4D33-555955215F8A" version="3.5">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:05:44 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>AA21F2F1-0A4B-D9D3-4D33-555955215F8A</designId>
+</OSDM_Design>

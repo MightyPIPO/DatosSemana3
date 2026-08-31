@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="F2BE041F-E7E4-AFCA-68D1-E041E863E0DC" containerWithKeyObject="B84C4E91-05CF-B723-2E35-F1F14447E13E" localFKIndex="DEDF6D9A-6D1D-3D97-6957-A6556BA62DCD" name="Cliente_Boleta_FK">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>CF625EA2-A5B3-80C5-310E-9E063FD50208</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<referredTableLongName>Boleta</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>16D0CEB5-98D1-DB1F-461B-372C9DE06005</referredTableID>
+<keyObject>93E4C207-D00B-6FA4-0F44-D2D610E5719B</keyObject>
+<referredKeyID>93E4C207-D00B-6FA4-0F44-D2D610E5719B</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>NumeroBoleta</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

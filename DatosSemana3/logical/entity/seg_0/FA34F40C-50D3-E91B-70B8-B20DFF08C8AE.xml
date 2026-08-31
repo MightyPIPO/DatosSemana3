@@ -1,0 +1,97 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="FA34F40C-50D3-E91B-70B8-B20DFF08C8AE" name="Cliente">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 19:30:50 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="NumeroCompra" id="8DBF89C2-E5D7-E4C1-770E-3510E17CB8C7">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:07:31 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="PuntosCliente" id="05ACE4CB-FBD1-F5B9-9D81-8870D23E3F41">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:07:42 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="VIP" id="B3F484CB-86D5-96A6-00AA-FAD67B96733F">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:08:07 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT033</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NumeroBoleta" id="7963C553-0563-B555-8687-752772D86414">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:10:39 UTC</createdTime>
+<generatorID>CF625EA2-A5B3-80C5-310E-9E063FD50208</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<referedAttribute>01F55D8B-773B-EC39-D41B-AB5C21EA57E8</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="RutTrb" id="2CC213A3-B08D-718C-22BC-AA5041503159">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:10:58 UTC</createdTime>
+<generatorID>39322B80-D1BE-6477-7626-88205E211B67</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<referedAttribute>6E89E96E-4880-7DB4-3DF5-755C69EAF6B8</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>9 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="8BB3E04F-F1FF-BE14-9768-9CAFFB2AB148" name="Cliente PK">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:07:38 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<engineerTo>
+<item key="E1726266-EA23-1F00-4BFA-B33961700A4F" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>8DBF89C2-E5D7-E4C1-770E-3510E17CB8C7</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

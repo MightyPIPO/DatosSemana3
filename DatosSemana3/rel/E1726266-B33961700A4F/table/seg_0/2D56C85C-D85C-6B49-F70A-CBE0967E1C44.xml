@@ -1,0 +1,92 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2D56C85C-D85C-6B49-F70A-CBE0967E1C44" name="Relation_8">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Sucursal_NumeroSuc" id="7318D9F6-968A-FF32-3EEB-FDBB4DC748F9">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E39CE085-C661-0B61-2923-01D14F20017E" referredColumn="F3B7A33F-6589-D634-CFF6-4A6A6913B33C"/>
+</associations>
+</Column>
+<Column name="Sucursal_NombreSuc" id="3A03A990-8F0C-0664-8E7D-DA47409FBEDA">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E39CE085-C661-0B61-2923-01D14F20017E" referredColumn="F3C7C80D-CA38-9F4C-43A8-3E5A1B6D4247"/>
+</associations>
+</Column>
+<Column name="Producto_NumeroProd" id="499D91E3-F784-47C4-B0CD-5B294AC66FEA">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C14ECB99-C8CC-E880-9C47-68E8B03375F8" referredColumn="ABA401AE-2983-D086-B559-9561B16933AD"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="484236DC-E98B-6352-ADF5-D1A9495DADA1" name="Relation_8_PK">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7318D9F6-968A-FF32-3EEB-FDBB4DC748F9"/>
+<colUsage columnID="3A03A990-8F0C-0664-8E7D-DA47409FBEDA"/>
+<colUsage columnID="499D91E3-F784-47C4-B0CD-5B294AC66FEA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D23485DC-4B15-6DF4-B45D-56DE83EB6B2E" name="Relation_8_Sucursal_FK">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>4B13F8E7-0239-D8D4-6FB4-D627A45A7AF3</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7318D9F6-968A-FF32-3EEB-FDBB4DC748F9"/>
+<colUsage columnID="3A03A990-8F0C-0664-8E7D-DA47409FBEDA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="EC8AAC5B-E23B-EDE7-AAAA-FA938165C44F" name="Relation_8_Producto_FK">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>4B13F8E7-0239-D8D4-6FB4-D627A45A7AF3</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="499D91E3-F784-47C4-B0CD-5B294AC66FEA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="76F71BB8-A813-1C40-0A10-8B2A424FE3E0" containerWithKeyObject="16D0CEB5-98D1-DB1F-461B-372C9DE06005" localFKIndex="24545F41-D69D-6F7E-D797-D50744011D0C" name="Boleta_Producto_FK">
+<createdBy>MightyPIPO</createdBy>
+<createdTime>2026-08-31 20:11:37 UTC</createdTime>
+<generatorID>7DFCE8AD-6198-7473-8DDE-FD9B72C29623</generatorID>
+<ownerDesignName>DatosSemana3</ownerDesignName>
+<referredTableLongName>Producto</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>F476D4FD-3720-17ED-3A26-A99D57D4C5EE</referredTableID>
+<keyObject>F7AEC943-F4BA-480B-A0B2-E0A44E06CC2B</keyObject>
+<referredKeyID>F7AEC943-F4BA-480B-A0B2-E0A44E06CC2B</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>NumeroProd</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>
